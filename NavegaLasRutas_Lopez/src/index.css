@@ -1,0 +1,12 @@
+/* Estilos mínimos para que se vea presentable */
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin: 0;
+  padding: 0;
+  background: #f7f7f8;
+  color: #222;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
